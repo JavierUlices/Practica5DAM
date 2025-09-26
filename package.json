@@ -18,7 +18,7 @@
     "electron-updater": "^6.6.2"
   },
   "build": {
-    "appId": "com.ulices.mireproductor",
+    "appId": "com.JavierUlices.mireproductor",
     "productName": "Mi Reproductor de Musica",
     "publish": {
       "provider": "github",
