@@ -1,0 +1,29 @@
+{
+  "name": "practica_5-dam",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --publish always"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^38.1.2",
+    "electron-builder": "^26.0.12"
+  },
+  "dependencies": {
+    "electron-updater": "^6.6.2"
+  },
+  "build": {
+    "appId": "com.ulices.mireproductor",
+    "productName": "Mi Reproductor de Musica",
+    "publish": {
+      "provider": "github",
+      "owner": "Javier Ulices",
+      "repo": "Mi-Reproductor-de-Musica"
+    }
+  }
+}
